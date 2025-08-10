@@ -1,0 +1,2 @@
+# RemoteShutDownScript
+リモートでシャットダウンするスクリプトです。
